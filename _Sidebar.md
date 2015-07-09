@@ -1,3 +1,3 @@
 # [Home](https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki)
 # [Meeting notes] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Meeting-notes)
-## [First CAP meeting] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/First-CAP-meeting)
+* ## [First CAP meeting] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/First-CAP-meeting)
