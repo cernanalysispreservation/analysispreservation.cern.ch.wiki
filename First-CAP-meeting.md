@@ -1,6 +1,6 @@
 Notes from the first CAP meeting on Monday, 9th of February 2015, 4-6PM CET, slides are available at https://indico.cern.ch/event/371432/
 
-Clarification: this is the meeting to take the next steps in the development of the Data Analysis Preservation Framework [DAPF]. This is a platform which allows capturing data, software, documentation and whatever else might be needed for your analysis in a CLOSED setting. There will be measures to allow users to publish captured materials easily (e.g. through the Open Data Portal), so the default setting is CLOSED.
+Clarification: this is the meeting to take the next steps in the development of the Data Analysis Preservation Framework [DAPF; now called CAP]. This is a platform which allows capturing data, software, documentation and whatever else might be needed for your analysis in a CLOSED setting. There will be measures to allow users to publish captured materials easily (e.g. through the Open Data Portal), so the default setting is CLOSED.
 
 For the time being we use [DAPF] for Data Analysis Preservation Framework. Terminology is under discussion.
 
@@ -16,86 +16,84 @@ Plans and requirements from collaborations and partners:
 
 **ALICE:**
 
-started discussing last year to define the analysis steps to store. This needs to be revisited now
+* started discussing last year to define the analysis steps to store. This needs to be revisited now
 
-want to have the possibility to change the sw (for the analysis)
+* want to have the possibility to change the sw (for the analysis)
 
-will provide more detailed feedback on the existing submission form and expected content to come
+* will provide more detailed feedback on the existing submission form and expected content to come
 
-have a student to experiment with the different steps
+* have a student to experiment with the different steps
 
-in parallel there is a big public data release ongoing for the CERN Open Data Portal
+* in parallel there is a big public data release ongoing for the CERN Open Data Portal
 
 **ATLAS:**
 
-formed a panel to define the goals and discuss different types of methodologies. A report is expected to be shared in summer. The panel is mandated to reach out to other collaborations and to the DAPF team to study the next steps and to support the decision making.
+* formed a panel to define the goals and discuss different types of methodologies. A report is expected to be shared in summer. The panel is mandated to reach out to other collaborations and to the DAPF team to study the next steps and to support the decision making.
 
-interest of having the Higgs legacy analysis as a bench-mark
+* interest of having the Higgs legacy analysis as a bench-mark
 
-interest to build use cases, e.g. possibly more narrow use cases than available through DAPF. There is an interest in intermediate tools like RIVET and RECAST
+* interest to build use cases, e.g. possibly more narrow use cases than available through DAPF. There is an interest in intermediate tools like RIVET and RECAST
 
-working on control centre for rivet analyses, now prototyping a full ATLAS example, including simulation and reconstruction, which does not require the original data, but some restricted final products. DAPF could serve as a test bed for more complex cases.
+* working on control centre for rivet analyses, now prototyping a full ATLAS example, including simulation and reconstruction, which does not require the original data, but some restricted final products. DAPF could serve as a test bed for more complex cases.
 
 **CMS:**
 
-pragmatic approach, different analyses as use-cases, ranging from the open data example analysis (very simplified - no MC, but complete) to complete, complex analyses.
+* pragmatic approach, different analyses as use-cases, ranging from the open data example analysis (very simplified - no MC, but complete) to complete, complex analyses.
 
-hoping to get an attractive tool for physicists that goes beyond existing platforms in CMS
+* hoping to get an attractive tool for physicists that goes beyond existing platforms in CMS
 
-well-defined storage for intermediate data available at the time of active analysis work
+* well-defined storage for intermediate data available at the time of active analysis work
 
-search functionalities (final states, triggers) should be available
+* search functionalities (final states, triggers) should be available
 
-this requires sophisticated metadata. Such metadata is usually available, but not necessarily exposed. We would need to work on the standardized preparation and exposure.
+* this requires sophisticated metadata. Such metadata is usually available, but not necessarily exposed. We would need to work on the standardized preparation and exposure.
 
-flexibility from full reproducibility to just final analysis steps is required
+* flexibility from full reproducibility to just final analysis steps is required
 
 **LHCb:**
 
-many people are asking for a solution for archiving code and data after the analysis
+* many people are asking for a solution for archiving code and data after the analysis
 
-interest not only on archiving, but also for an area where the preserved code can be run
+* interest not only on archiving, but also for an area where the preserved code can be run
 
-provides detailed feedback on the existing submission form [see slides attached]
+* provides detailed feedback on the existing submission form 
 
-would like to discuss what is feasible: i.e. how much data we can archive, which level, how much code, can we produce and archive a complete VM environment, what are the resources?
+* would like to discuss what is feasible: i.e. how much data we can archive, which level, how much code, can we produce and archive a complete VM environment, what are the resources?
 
 **DASPOS:**
 
-big metadata effort, working closely with CODP group
+* big metadata effort, working closely with CODP group
 
-from technical side: trying to understand what to put behind the workflows (definition of a workflow container).
+* from technical side: trying to understand what to put behind the workflows (definition of a workflow container).
 
-One core question for DASPOS work: How does one instantiate workflows using DAPF, RECAST or RIVET?
+* One core question for DASPOS work: How does one instantiate workflows using DAPF, RECAST or RIVET?
 
-Continued interest in contributing to the underlying infrastructure to complement things IT is working on
+* Continued interest in contributing to the underlying infrastructure to complement things IT is working on
 
-received a workshop grant to run cross disciplinary multi stakeholder workshops. Topics will also include knowledge preservation and representation.
+* received a workshop grant to run cross disciplinary multi stakeholder workshops. Topics will also include knowledge preservation and representation.
 
 **DPHEP:**
 
-important area to work on, requested by funders ⇒ DPHEP very interested to contribute
+* important area to work on, requested by funders ⇒ DPHEP very interested to contribute
 
-we need to be clear about scope, resources, expectations
+* we need to be clear about scope, resources, expectations
 
-do we preserve or capture (and connect to preservation services)? Needs to be clarified.
+* do we preserve or capture (and connect to preservation services)? Needs to be clarified.
 
-don’t hard code details
-
- 
+* don’t hard code details
 
 **RECAST:**
 
-RECAST (in its latest version) was just released on https://recast-demo.cern.ch
+* RECAST (in its latest version) was just released on https://recast-demo.cern.ch
 
-RECAST will “engage” with the data available on the DAPF, thus using it for requests. Work has already started.
+* RECAST will “engage” with the data available on the DAPF, thus using it for requests. Work has already started.
 
-RECAST will need a place to preserve the outputs, also it is needed to mint DOIs for the results. [CERN mints DOIs for data]
+* RECAST will need a place to preserve the outputs, also it is needed to mint DOIs for the results. [CERN mints DOIs for data]
 
-do we need an analysis catalogue? where would that sit? For content openly accessible, it could for example be done through INSPIRE which is a content aggregator anyway.
+* do we need an analysis catalogue? where would that sit? For content openly accessible, it could for example be done through INSPIRE which is a content aggregator anyway.
 
 
- 
+***
 
 _To be done now:_
 
@@ -112,8 +110,9 @@ each collaboration: please provide us with the content specifications that shoul
 * Access restrictions?
 
 Please provide this within the next 2 weeks. We are happy to help you in putting this list to together. 
-
 partner initiatives: please let us know if you require specific interfaces/APIs/… and please share your timeframes with us, so we can take that into account. And, of course, let us know if you wish you to contribute to a specific tasks
+
+<br><br>
 
 _Further concrete actions for the time to the next meeting:_
 
