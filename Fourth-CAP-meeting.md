@@ -1,1 +1,5 @@
-Notes from the fourth CAP meeting on Thursday, 17th of September 2015, 3-5PM CET
+The fourth CAP meeting took place on Thursday, 17th of September 2015, 3-5PM CET
+
+Notes from the meeting:
+
+- Patricia and Sünje reported on the progress on the JSON metadata schema specifications. Pamfilos implemented a first version (which will be revised based on testing during the next months). DASPOS organized a HEP ontology boot camp at the University of Notre Dame in May. A first draft for a common HEP ontology was developed so far covering the detector final state and data processing workflows (with input from all LHC collaborations). They are now being tested with real data (e.g. the latest CMS Open Data release). Part of the results were submitted to and will be presented at the Workshop on Ontology and Semantic Web Patterns in October 2015 (http://ontologydesignpatterns.org/wiki/WOP:2015). 
