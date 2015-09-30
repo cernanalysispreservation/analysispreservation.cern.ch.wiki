@@ -10,15 +10,15 @@ Notes from the meeting:
 CAP: eager to test the available pieces on CAP. Interest to start using the CMS survey on production first (before CAP is completely on production level).
 COD: Getting ready to select the MC data for the next data release.
 
-- Update from **ATLAS**:
+- Update from **ATLAS**:  
 CAP: Task force for data preservation is working on a report and recommendations. More detailed update will be available by David South (later).
 COD: Development team met with F. Socher regarding the release of new ATLAS masterclass data this autumn.
 
-- Update from **LHCb**:
+- Update from **LHCb**:  
 CAP: Eager to test LHCb JSON schema. Looking for volunteers to test. Feedback will be elicited at computing workshop in Mid-Nov. Would be good if tutorial and test possible by then. Interest to organize some work days at CERN with CAP team to get this done.  Possible use of Marc-Olivier's code. Common LHCb/Yandex work on exercises using IPython notebooks.
 COD: Data release approved by collaboration. In addition, a prototype of a new tool for the research section of the Open Data Portal is ready. Meeting needed to understand how this could be implemented on COD.
 
-- Update from **ALICE** (absent):
+- Update from **ALICE** (absent):  
 COD: Big data release coming. Data/code underlying publications have been prepared for preservation/release.
 
 **RECAST**:
