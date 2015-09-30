@@ -1,7 +1,7 @@
 The fourth CAP meeting took place on Thursday, 17th of September 2015, 3-5PM CET
 
 Notes from the meeting:
-
+<p align="justify">
 - Patricia and Sünje reported on the progress on the JSON metadata schema specifications. Pamfilos implemented a first version (which will be revised based on testing during the next months). DASPOS organized a HEP ontology boot camp at the University of Notre Dame in May. A first draft for a common HEP ontology was developed so far covering the detector final state and data processing workflows (with input from all LHC collaborations). They are now being tested with real data (e.g. the latest CMS Open Data release). Part of the results were submitted to and will be presented at the Workshop on Ontology and Semantic Web Patterns in October 2015 (http://ontologydesignpatterns.org/wiki/WOP:2015). 
 
 - Tibor and Pamfilos showed the latest progress on the development site. Major changes in the backend happened, e.g. the system now runs entirely through Docker, so that data submitted to the current CAP version are already being stored and CERN OAuth/SSO is used for authentication and permission/access setting (through e-group membership). The CMS Statistics Questionnaire is done and so is the first JSON based submission form (which is now being tested and revised).  
@@ -36,4 +36,4 @@ Homework for CAP team (and others where applicable):
 - contact D. South for detailed update on task force 
 - RECAST: understand how to use data from RECAST, reach out for feedback on JSON/metadata. 
 
-Please note: CAP documentation and notes are available in the github repository as well. https://github.com/cernanalysispreservation/analysis-preservation.cern.ch
+Please note: CAP documentation and notes are available in the github repository as well. https://github.com/cernanalysispreservation/analysis-preservation.cern.ch </p>
