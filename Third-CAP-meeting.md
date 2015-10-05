@@ -12,7 +12,7 @@ documentation and requirements that will be set up on github.
 - Internal discussions within ATLAS indicate support for Analysis Preservation Service and RECAST (and their integration).
 Final report including recommendations to be made by the end of summer 2015.
 - Please note that we changed the naming conventions (based on the discussions in the past meetings). It is now: (CERN) Analysis Preservation Service/Portal. 
-- T. set up the github organizsations. Everyone is encouraged to set their contributor role from private to public to show their contribution to the development.
+- T. set up the github organisations. Everyone is encouraged to set their contributor role from private to public to show their contribution to the development.
 - S. changed the alias of this e-group:  analysis-preservation-development@cern.ch
 
 Use cases:
