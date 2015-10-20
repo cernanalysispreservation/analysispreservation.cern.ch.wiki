@@ -93,7 +93,7 @@ _The CAP platform will provide visibility and central storage to user created da
 
 A collaboration member would like to present his/her analysis at a conference (or submit a paper to a journal). S/he is requested to submit the details of the analysis for peer review and approval. This requires a documentation of the data and parameters used. Thus, one needs to find and compile these details again.  
 
-_CAP could make this much easier. The researchers has been using this tool to take snapshots of his/her progress. Furthermore, s/he has been asked to enter the analysis details into CAP when demanding data access earlier. Thus, all the information needed for the approval is already in there. H/she chooses the kind of approval s/he needs (conference, paper…) and receives the relevant information. One could also imagine a workflow in which the details are submitted automatically to the committee or granting the review committee access to the analysis record in CAP.  _
+_CAP could make this much easier. The researchers has been using this tool to take snapshots of his/her progress. Furthermore, s/he has been asked to enter the analysis details into CAP when demanding data access earlier. Thus, all the information needed for the approval is already in there. H/she chooses the kind of approval s/he needs (conference, paper…) and receives the relevant information. One could also imagine a workflow in which the details are submitted automatically to the committee or granting the review committee access to the analysis record in CAP._  
 
 ***
 
