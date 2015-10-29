@@ -112,7 +112,7 @@ _CAP could enable a “closed” by invitation only access service to allow revi
 
 ***
 
-Conclusion: Plenty of use-cases can profit from a kind of a “standard annotated log-book” such as CAP which links to ancillary material or the location of the material captured in the submission (or provides the files immediately)  
+**Conclusion:** Plenty of use-cases can profit from a kind of a “standard annotated log-book” such as CAP which links to ancillary material or the location of the material captured in the submission (or provides the files immediately)  
   
 
   * **How could the user experience look like in the future?**  
