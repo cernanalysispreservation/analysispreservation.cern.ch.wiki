@@ -137,6 +137,7 @@ optional fields:
   "$schema": "http://json-schema.org/draft-04/schema#",
   "id": "http://jsonschema.net",
   "type": "object",
+  "additionalProperties": false,
   "properties": {
     "cmd": {
       "id": "http://jsonschema.net/cmd",
