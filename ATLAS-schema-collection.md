@@ -170,3 +170,42 @@ optional fields:
   "cmd":"./hello_world"
 }
 ```
+
+## Step Schema
+This schema is a thin wrapper schema that holds a process, a publisher and a environment
+```
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "id": "http://jsonschema.net",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "process": {
+      "id": "http://jsonschema.net/process",
+      "type": "object",
+      "oneOf": [
+          { "$ref": "/static/jsonschemas/atlas/strininterp-proc-schema.json#" }
+      ]
+    },
+    "publisher": {
+      "id": "http://jsonschema.net/publisher",
+      "type": "object",
+      "oneOf": [
+          { "$ref": "/static/jsonschemas/atlas/fromattr-pub-schema.json#" }
+      ]
+    },
+    "environment": {
+      "id": "http://jsonschema.net/environment",
+      "type": "object"
+      "oneOf": [
+          { "$ref": "/static/jsonschemas/atlas/docker-enc-schema.json#" }
+      ]
+    }
+  },
+  "required": [
+    "process",
+    "publisher",
+    "environment"
+  ]
+}
+```
