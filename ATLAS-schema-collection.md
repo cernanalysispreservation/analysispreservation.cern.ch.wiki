@@ -238,3 +238,20 @@ this should now validate:
 	}
 }
 ```
+
+and this also
+```
+{
+  "process": {
+    "cmd": "./hello_world",
+    "process-type": "string-interpolated-cmd"
+  },
+  "publisher": {
+    "publisher-type": "process-attr-pub"
+  },
+  "environment": {
+    "image": "lukasheinrich/walkthrough_one",
+    "environment-type": "docker-encapsulated"
+  }
+}
+```
