@@ -87,6 +87,7 @@ optional fields:
 
 ## Publisher Schemas:
 ### Attribute-Based Publisher
+#### schema
 ```
 {
   "$schema": "http://json-schema.org/draft-04/schema#",
@@ -111,7 +112,7 @@ optional fields:
   ]
 }
 ```
-Test instances
+#### Test instances
 ```
 {
   "publisher-type": "process-attr-pub"
@@ -126,3 +127,6 @@ Test instances
   }
 }
 ```
+
+## Process Schemas:
+
