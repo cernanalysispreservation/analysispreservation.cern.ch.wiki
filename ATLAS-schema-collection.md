@@ -85,6 +85,7 @@ optional fields:
 ```
 
 ## Publisher Schemas:
+### Attribute-Based Publisher
 ```
 {
   "$schema": "http://json-schema.org/draft-04/schema#",
