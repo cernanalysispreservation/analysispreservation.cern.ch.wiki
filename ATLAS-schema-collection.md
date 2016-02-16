@@ -209,3 +209,32 @@ This schema is a thin wrapper schema that holds a process, a publisher and a env
 	]
 }
 ```
+
+#### Test Instances
+this should now validate:
+
+```
+{
+	"process": {
+		"cmd": "./hello_world",
+		"process-type": "string-interpolated-cmd"
+	},
+	"publisher": {
+		"outputmap": {
+			"output": "outList",
+			"another output": ["onePar", "anotherPar"]
+		},
+		"publisher-type": "process-attr-pub"
+	},
+	"environment": {
+		"envvars": {
+			"ROOTSYS": "/usr/local"
+		},
+		"envscript": "/resources/setup.s",
+		"environment-type": "docker-encapsulated",
+		"imagetag": "latest",
+		"image": "lukasheinrich/walkthrough_one",
+		"resources": ["CVMFS", "GRIDProxy"]
+	}
+}
+```
