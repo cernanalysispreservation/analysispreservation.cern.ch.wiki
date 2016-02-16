@@ -87,7 +87,7 @@ optional fields:
 
 ## Publisher Schemas:
 ### Attribute-Based Publisher
-#### schema
+#### Schema
 ```
 {
   "$schema": "http://json-schema.org/draft-04/schema#",
@@ -129,4 +129,33 @@ optional fields:
 ```
 
 ## Process Schemas:
+### simple command process (string interpolated)
 
+#### Schema
+```
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "id": "http://jsonschema.net",
+  "type": "object",
+  "properties": {
+    "cmd": {
+      "id": "http://jsonschema.net/cmd",
+      "type": "string"
+    }
+  },
+  "required": [
+    "cmd"
+  ]
+}
+```
+#### Test Instances
+```
+{
+  "cmd":"./command {someattr} {anotherattr}"
+}
+```
+```
+{
+  "cmd":"./hello_world"
+}
+```
