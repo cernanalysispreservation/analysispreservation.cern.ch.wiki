@@ -120,7 +120,7 @@ Test instances
 ```
 {
   "publisher-type": "process-attr-pub",
-  "output_map": {
+  "outputmap": {
     "output": "outList",
     "another output": ["onePar", "anotherPar"]
   }
