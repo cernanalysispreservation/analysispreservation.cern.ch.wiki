@@ -139,12 +139,20 @@ optional fields:
   "type": "object",
   "additionalProperties": false,
   "properties": {
+    "process-type": {
+      "id": "http://jsonschema.net/process-type",
+      "type": "string",
+      "enum": [
+        "string-interpolated-cmd"
+      ]
+    },
     "cmd": {
       "id": "http://jsonschema.net/cmd",
       "type": "string"
     }
   },
   "required": [
+    "process-type",
     "cmd"
   ]
 }
@@ -152,11 +160,13 @@ optional fields:
 #### Test Instances
 ```
 {
-  "cmd":"./command {someattr} {anotherattr}"
+  "process-type":"string-interpolated-cmd",
+  "cmd":"./hello_world {someattr} {anotherattr}"
 }
 ```
 ```
 {
+  "process-type":"string-interpolated-cmd",
   "cmd":"./hello_world"
 }
 ```
