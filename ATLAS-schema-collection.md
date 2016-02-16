@@ -83,3 +83,41 @@ optional fields:
   "envvars":{"ROOTSYS":"/usr/local"}
 }
 ```
+
+## Publisher Schemas:
+```
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "id": "http://jsonschema.net",
+  "type": "object",
+  "properties": {
+    "publisher-type": {
+      "id": "http://jsonschema.net/schema",
+      "type": "string",
+      "enum": ["process-attr-pub"]
+    },
+    "output_map": {
+      "id": "http://jsonschema.net/output_map",
+      "type": "object"
+    }
+  },
+  "required": [
+    "publisher-type"
+  ]
+}
+```
+Test instances
+```
+{
+  "publisher-type": "process-attr-pub"
+}
+```
+```
+{
+  "publisher-type": "process-attr-pub",
+  "output_map": {
+    "output": "outList",
+    "another output": ["onePar", "anotherPar"]
+  }
+}
+```
