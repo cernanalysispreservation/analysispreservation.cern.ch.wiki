@@ -26,6 +26,7 @@ optional fields:
   "$schema": "http://json-schema.org/draft-04/schema#",
   "id": "http://jsonschema.net",
   "type": "object",
+  "additionalProperties": false,
   "properties": {
     "environment-schema": {
       "id": "http://jsonschema.net/environment-schema",
@@ -91,14 +92,17 @@ optional fields:
   "$schema": "http://json-schema.org/draft-04/schema#",
   "id": "http://jsonschema.net",
   "type": "object",
+  "additionalProperties": false,
   "properties": {
     "publisher-type": {
-      "id": "http://jsonschema.net/schema",
+      "id": "http://jsonschema.net/publisher-type",
       "type": "string",
-      "enum": ["process-attr-pub"]
+      "enum": [
+        "process-attr-pub"
+      ]
     },
-    "output_map": {
-      "id": "http://jsonschema.net/output_map",
+    "outputmap": {
+      "id": "http://jsonschema.net/outputmap",
       "type": "object"
     }
   },
