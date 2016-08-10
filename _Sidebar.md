@@ -8,3 +8,5 @@
 
 ## [Requirements] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Requirements-Engineering-for-CAP)
 ## [Use cases] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Use-cases)
+
+## [LHCb] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/LHCb-data-production-database)
