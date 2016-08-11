@@ -16,5 +16,5 @@ The database of official productions of the LHCb real data and simulated data. I
 
 # Implementation
 
-For further details about the database structure please look [here](https://github.com/atrisovic/analysis-preservation.cern.ch/blob/master/cap/modules/experiments/scripts/lhcb/Ana's%20Notes.pdf).
-Implemented in Neo4j 2.3.1
+* For further details about the database structure please look [here](https://github.com/atrisovic/analysis-preservation.cern.ch/blob/master/cap/modules/experiments/scripts/lhcb/Ana's%20Notes.pdf).
+* Implemented in Neo4j 2.3.1
