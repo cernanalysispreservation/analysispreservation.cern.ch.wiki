@@ -10,6 +10,6 @@
 ## [Use cases] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Use-cases)
 
 ## [LHCb] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/LHCb-data-production-database)
-* [Data preservation project at LHCb]
+* [Data preservation project at LHCb] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Data-preservation-project-at-LHCb)
 * [LHCb data production database] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/LHCb-data-production-database)
 * [Web portal for LHCb data production]
