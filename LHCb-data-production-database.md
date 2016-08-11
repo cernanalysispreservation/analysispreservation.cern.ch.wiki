@@ -1,6 +1,6 @@
 # Introduction
 
-The database of official productions of the LHCb real data and simulated data.
+The database of official productions of the LHCb real data and simulated data. It includes meta data of the LHCb software stack and dependencies between the components.
 
 # Use-cases
 
