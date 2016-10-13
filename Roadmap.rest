@@ -1,0 +1,29 @@
+Roadmap
+=======
+
+Project overview
+----------------
+
+.. image:: http://simko.home.cern.ch/simko/tmp/cap-recap-and-roadmap-2016-07-05/introduction.png
+
+Three pillars
+-------------
+
+**1. Describe**
+
+.. image:: http://simko.home.cern.ch/simko/tmp/cap-recap-and-roadmap-2016-07-05/describe.png
+
+**2. Capture**
+
+.. image:: http://simko.home.cern.ch/simko/tmp/cap-recap-and-roadmap-2016-07-05/capture.png
+
+**3. Reuse**
+
+.. image:: http://simko.home.cern.ch/simko/tmp/cap-recap-and-roadmap-2016-07-05/reuse.png
+
+Roadmap
+-------
+
+**LHCb**
+
+.. image:: http://simko.home.cern.ch/simko/tmp/cap-recap-and-roadmap-2016-07-05/lhcb.png
