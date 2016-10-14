@@ -27,3 +27,7 @@ Roadmap
 **LHCb**
 
 .. image:: http://simko.home.cern.ch/simko/tmp/cap-recap-and-roadmap-2016-07-05/lhcb.png
+
+**CMS**
+
+.. image:: http://simko.home.cern.ch/simko/tmp/cap-recap-and-roadmap-2016-07-05/cms.png
