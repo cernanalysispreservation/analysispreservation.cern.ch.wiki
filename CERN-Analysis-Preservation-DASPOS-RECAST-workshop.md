@@ -48,15 +48,17 @@ Analysis submission, are we missing out on any types of analysis? What is needed
    * Functionality: demo and quick intro from session chair
    * Schemas, search
    * Connections to internal databases
+   * Next steps
 
 * Capture
    * Functionality: demo and quick intro from session chair 
    * Tools, dependencies, scalability
+   * Next steps
 
 * Reuse
-   * RECAST and DASPOS demonstrations
-   * Functionality: demo and quick intro from session chair 
+   * RECAST and DASPOS demonstrations. Quick intro from session chair 
    * what is needed and what is "wishful thinking"
+   * Next steps
 
 * Other discussion topics
    * User testing
