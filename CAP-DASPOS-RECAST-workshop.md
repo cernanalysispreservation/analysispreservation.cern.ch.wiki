@@ -68,7 +68,7 @@ _Lunch break_
 
 
 
-**Becoming concrete for the way ahead**
+** Way ahead**
 
 * Priorities
 * Roadmap
