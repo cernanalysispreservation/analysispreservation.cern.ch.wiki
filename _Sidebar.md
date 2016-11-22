@@ -6,6 +6,9 @@
 * [Fourth CAP meeting] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Fourth-CAP-meeting)
 * [Fifth CAP meeting] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Fifth-CAP-meeting)
 
+## [Workshops] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Workshops)
+*
+
 ## [Requirements] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Requirements-Engineering-for-CAP)
 ## [Use cases] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Use-cases)
 ## [User stories] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/User-Stories)
