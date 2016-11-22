@@ -35,39 +35,37 @@ Hence, after short demonstrations, most part of the day should be spent on a dis
       * RECAST: reuse/re-interpretation, execution 
    * What is your role (community) [2min]
 
-**Demo**
+**Demos and Discussions**
 
-* Demonstrations and immediate feedback [30min each] 
-   * CAP
-   * RECAST - CAP
-   * Umbrella - CAP (may not be ready by the workshop - explanation of schematic)
+* Demonstrations and immediate feedback [30min each during their respective sections] 
+* Roundtable discussion with whiteboard to capture major elements, probably probing each experiment
 
 
 _Lunch break_
 
 
-**Discussions**
-
-* What are we missing? (Roundtable discussion with whiteboard to capture major elements, probably probing each experiment)
+* Describe
+   * Schema description
+   * Better search
    * Functionality
-   * Capture tools
-   * Schema
-   * Search
    * Connections to internal databases
-* Help us defining the “Reuse” case better…
+* Capture
+   * Integration with more internal tools? 
+   * Capture tools
+   * User tools
+* Reuse
    * What is realistic
    * What is “the future”
-* Becoming more concrete, what should be priority
-   * Integration with more internal tools? 
-   * User tools
-   * Better search
-* How can we run more tests with users and data and roll out incrementally? We need internal support to test and gather feedback before rolling out
+
+* Other discussion topics: 
+   * How can we run more tests with users and data and roll out incrementally? We need internal support to test and gather feedback before rolling out
    * Is the ambassador model sth to that could work?
 
 
 
 **Becoming concrete for the way ahead**
 
+* Priorities
 * Roadmap
 * Wrapping up the discussion - what are the lessons learnt
 
