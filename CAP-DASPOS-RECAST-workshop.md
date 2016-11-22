@@ -59,7 +59,7 @@ _Lunch break_
    * What is realistic
    * What is “the future”
 
-* Other discussion topics: 
+* Other discussion topics
    * How can we run more tests with users and data and roll out incrementally? We need internal support to test and gather feedback before rolling out
    * Is the ambassador model sth to that could work?
 
