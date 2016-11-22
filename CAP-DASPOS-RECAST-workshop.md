@@ -16,7 +16,7 @@
 The aims of this mini workshop are:
 
 * getting community members together to give feedback on the first prototype of CERN Analysis Preservation (CAP) and its connection with RECAST and DASPOS work. Special emphasis will be given to the three high-level use cases of CAP: 
-**describe, capture and reuse a physics analysis. **
+*describe, capture and reuse a physics analysis. *
 
 Dedicated sessions shall allow a more detailed discussion of functionalities and expectations from the community to inform the roadmap of the services/tools/integrations.
 
