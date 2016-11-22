@@ -19,8 +19,8 @@ The aims of this mini workshop are:
 
 Dedicated sessions shall allow a more detailed discussion of functionalities and expectations from the community to inform the roadmap of the services/tools/integrations.
 
-Hence, in practice, after short demonstrations, most part of the day should be spent on a discussion of the next steps. Examples include, but are not limited to: 
-Analysis submission, are we missing out on any types of analysis? What is needed (beyond RECAST) for reuse/reinterpretation, what is needed or interesting to do on top of CAP, how should tools be connected (for example connected to CAP). 
+Hence, in practice, after short demonstrations, most part of the day should be spent on a discussion of the next steps. Examples include, but are not limited to:  
+Analysis submission, are we missing out on any types of analysis, What is needed (beyond RECAST) for reuse/reinterpretation, what is needed or interesting to do on top of CAP, how should tools be connected (for example connected to CAP), etc.
 
 
 **Proposed workshop agenda:**
@@ -39,7 +39,7 @@ Analysis submission, are we missing out on any types of analysis? What is needed
 
 **Demonstrations**
 
-* Demonstrations and immediate feedback on prototypes: from submission, preservation to reexecution of an analysis [1h] 
+* Demonstrations and immediate feedback on prototypes: from submission, preservation to re-execution of an analysis [1h] 
 
 
 **Focused Discussions on "Describe, Capture, Reuse": current state, missing pieces and roadmap**
@@ -57,7 +57,7 @@ Analysis submission, are we missing out on any types of analysis? What is needed
 
 * Reuse
    * RECAST and DASPOS intros and (potentially) demonstrations in more detail. Quick intro from session chair 
-   * what is needed and what is "wishful thinking"
+   * What is needed and what is "wishful thinking"
    * Next steps
 
 * Other discussion topics
