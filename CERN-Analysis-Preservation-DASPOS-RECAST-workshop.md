@@ -42,7 +42,7 @@ Analysis submission, are we missing out on any types of analysis? What is needed
 * Demonstrations and immediate feedback on prototypes [1h] 
 
 
-**Focused Discussions on "Describe, Capture, Reuse"**
+**Focused Discussions on "Describe, Capture, Reuse": current state, missing pieces and roadmap**
 
 * Describe  
    * Functionality: demo and quick intro from session chair
