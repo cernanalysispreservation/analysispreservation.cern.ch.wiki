@@ -22,8 +22,7 @@ The aims of this mini workshop are:
 * discussing the more detailed functionalities and expectations from the community to inform the roadmap of the services/tools/integrations.
 
 
-Hence, after short demonstrations, most part of the day should be spent on a discussion of the next steps. Examples include, but are not limited to: On the submission form, are we missing out on any types of analysis? What is needed (beyond RECAST) for reuse/ reinterpretation, what is interesting to do, what tools might be needed on top of CAP, how tools should be connected (for example connected to CAP). (Some mention of Umbrella functionality here for re-use.)
-
+Hence, after short demonstrations, most part of the day should be spent on a discussion of the next steps. Examples include, but are not limited to: On the submission form, are we missing out on any types of analysis? What is needed (beyond RECAST) for reuse/ reinterpretation, what is interesting to do, what tools might be needed on top of CAP, how tools should be connected (for example connected to CAP).
 
 **Proposed workshop agenda:**
 
