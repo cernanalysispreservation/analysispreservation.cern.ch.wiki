@@ -1,4 +1,3 @@
-## Working meeting on CERN Analysis Preservation, DASPOS and RECAST
 
 ### Draft Agenda
 
