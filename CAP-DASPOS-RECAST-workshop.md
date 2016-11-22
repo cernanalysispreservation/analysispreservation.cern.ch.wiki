@@ -47,8 +47,8 @@ Hence, after short demonstrations, most part of the day should be spent on a dis
 _Lunch break_
 
 
-* Describe
-   * CAP demostration
+* Describe  
+   * CAP demonstration
    * Schema description
    * Better search
    * Functionality
@@ -64,7 +64,7 @@ _Lunch break_
 
 * Other discussion topics
    * How can we run more tests with users and data and roll out incrementally? We need internal support to test and gather feedback before rolling out
-   * Is the ambassador model sth to that could work?
+   * Is the ambassador model something that could work?
 
 
 
