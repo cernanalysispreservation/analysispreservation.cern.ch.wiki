@@ -48,16 +48,19 @@ _Lunch break_
 
 
 * Describe  
+   
    * CAP demonstration
    * Schema description
    * Better search
    * Functionality
    * Connections to internal databases
 * Capture
+
    * Integration with more internal tools? 
    * Capture tools
    * User tools
 * Reuse
+
    * RECAST and DASPOS demonstrations
    * What is realistic
    * What is “the future”
