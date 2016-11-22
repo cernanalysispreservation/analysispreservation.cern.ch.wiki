@@ -2,27 +2,27 @@
 
 ### Draft Agenda
 
-**When:** January
+**When:** January, see http://doodle.com/poll/7ek5xm5se3d2wk3s
 
 **Where:** CERN, physical presence preferred, virtual participation possible, if needed
 
 **How long:** 1 day, potentially closed working meeting afterwards?
 
-**Who should come:** delegates from the LHC collaborations (preservation officers plus friends; software librarians?), core team, people interested from analysis-preservation-development (around 60 people are on that list)
+**Who should come:** delegates from the LHC collaborations, core CAP/RECAST/DASPOS team
 
 
 **Abstract**
 
-
 The aims of this mini workshop are:
 
+* getting community members together to give feedback on the first prototype of CERN Analysis Preservation (CAP) and its connection with RECAST and DASPOS work. Special emphasis will be given to the three high-level use cases of CAP: 
+* * describe, capture and reuse a physics analysis. 
 
-* getting community members together to give feedback on the first prototype of CERN Analysis Preservation (CAP), DASPOS work and RECAST
-   * Capturing, preserving and reusing a physics analysis
-* discussing the more detailed functionalities and expectations from the community to inform the roadmap of the services/tools/integrations
+Dedicated sessions shall allow a more detailed discussion of functionalities and expectations from the community to inform the roadmap of the services/tools/integrations.
 
+Hence, in practice, after short demonstrations, most part of the day should be spent on a discussion of the next steps. Examples include, but are not limited to: 
+Analysis submission, are we missing out on any types of analysis? What is needed (beyond RECAST) for reuse/reinterpretation, what is needed or interesting to do on top of CAP, how should tools be connected (for example connected to CAP). 
 
-Hence, after short demonstrations, most part of the day should be spent on a discussion of the next steps. Examples include, but are not limited to: On the submission form, are we missing out on any types of analysis? What is needed (beyond RECAST) for reuse/ reinterpretation, what is interesting to do, what tools might be needed on top of CAP, how tools should be connected (for example connected to CAP).
 
 **Proposed workshop agenda:**
 
