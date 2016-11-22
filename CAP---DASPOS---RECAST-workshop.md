@@ -37,7 +37,7 @@ Hence, after short demonstrations, most part of the day should be spent on a dis
 
 **Demos and Discussions**
 
-* Demonstrations and immediate feedback [30min each during their respective sections] 
+* Demonstrations and immediate feedback [30min each] 
 * Roundtable discussion with whiteboard to capture major elements, probably probing each experiment
 
 
@@ -45,6 +45,7 @@ _Lunch break_
 
 
 * Describe
+   * CAP demostration
    * Schema description
    * Better search
    * Functionality
@@ -54,6 +55,7 @@ _Lunch break_
    * Capture tools
    * User tools
 * Reuse
+   * RECAST and DASPOS demonstrations
    * What is realistic
    * What is “the future”
 
