@@ -33,16 +33,15 @@ Analysis submission, are we missing out on any types of analysis? What is needed
 * Introduction [15min] 
    * What are we trying to do? Introduce topics of data/knowledge preservation, reproducibility [5 min]
    * What is our role? [15min]
-      * CAP: capture, preservation, reuse
+      * CAP: describe, capture, reuse
       * DASPOS: Data and software preservation, reuse, execution
       * RECAST: reuse/re-interpretation, execution 
-   * What is your role (community) [2min]
+   * What is your role (community) 
 
 **Demos and Discussions**
 
 * Demonstrations and immediate feedback [30min each] 
-* Roundtable discussion to capture major (missing) elements
-
+* Roundtable discussion to capture major (missing) elements in particular in regards to "describe, capture, reuse". 
 
 
 * Describe  
