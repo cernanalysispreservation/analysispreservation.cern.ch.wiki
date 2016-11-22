@@ -37,35 +37,29 @@ Analysis submission, are we missing out on any types of analysis? What is needed
       * RECAST: reuse/re-interpretation, execution 
    * What is your role (community) 
 
-**Demos and Discussions**
+**Demonstrations**
 
-* Demonstrations and immediate feedback [30min each] 
-* Roundtable discussion to capture major (missing) elements in particular in regards to "describe, capture, reuse". 
+* Demonstrations and immediate feedback on prototypes [1h] 
 
+**Focused Discussions on "Describe, Capture, Reuse"
 
 * Describe  
-   
-   * CAP demonstration
-   * Schema description
-   * Better search
-   * Functionality
+   * Functionality: demo and quick intro from session chair
+   * Schemas, search
    * Connections to internal databases
 
 * Capture
-   * Integration with more internal tools? 
-   * Capture tools
-   * User tools
+   * Functionality: demo and quick intro from session chair 
+   * Tools, dependencies, scalability
 
 * Reuse
-
    * RECAST and DASPOS demonstrations
-   * What is realistic
-   * What is “the future”
+   * Functionality: demo and quick intro from session chair 
+   * what is needed and what is "wishful thinking"
 
 * Other discussion topics
-   * How can we run more tests with users and data and roll out incrementally? We need internal support to test and gather feedback before rolling out
-   * Is the ambassador model something that could work?
-
+   * User testing
+   * Roll-out challenges
 
 
 **Way ahead**
