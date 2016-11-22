@@ -68,7 +68,7 @@ _Lunch break_
 
 
 
-** Way ahead**
+**Way ahead**
 
 * Priorities
 * Roadmap
