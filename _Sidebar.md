@@ -7,7 +7,7 @@
 * [Fifth CAP meeting] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Fifth-CAP-meeting)
 
 ## [Workshops] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Workshops)
-* [CAP - DASPOS - RECAST workshop] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/CAP---DASPOS---RECAST-workshop-agenda)
+* [CAP - DASPOS - RECAST workshop] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/CERN-Analysis-Preservation-DASPOS-RECAST-workshop)
 
 ## [Requirements] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Requirements-Engineering-for-CAP)
 ## [Use cases] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Use-cases)
