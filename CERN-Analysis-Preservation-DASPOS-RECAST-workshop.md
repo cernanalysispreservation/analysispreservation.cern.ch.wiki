@@ -40,12 +40,12 @@ Start: 9AM, End: 5PM
 
 **Demonstrations**
 
-* 9.30 to 10.30 AM: Demonstrations and immediate feedback on prototypes: from submission, preservation to re-execution of an analysis [1h] 
+**9.30 to 10.30 AM: Demonstrations and immediate feedback on prototypes: from submission, preservation to re-execution of an analysis**
 
 
 **Focused Discussions on "Describe, Capture, Reuse": current state, missing pieces and roadmap**
 
-* 10.30 to 11.30 AM Describe [1h]  
+**10.30 to 11.30 AM Describe** 
    * Functionality: quick intro and possible demo of analysis submission from session chair
    * Schemas, search
    * Connections to internal databases
@@ -53,12 +53,12 @@ Start: 9AM, End: 5PM
 
 **Lunch break**
 
-**12.30PM to 1PM: Capture [0.5 h] **
+**12.30PM to 1PM: Capture**
    * Functionality: quick intro from session chair and, if needed, demo
    * Tools, dependencies, scalability
    * Next steps
 
-**1PM to 2PM: Reuse [1h]**
+**1PM to 2PM: Reuse**
    * RECAST and DASPOS intros and (potentially) demonstrations in more detail. Quick intro from session chair 
    * What is needed and what is "wishful thinking"
    * Next steps
