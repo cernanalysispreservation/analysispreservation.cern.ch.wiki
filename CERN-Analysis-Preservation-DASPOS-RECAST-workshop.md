@@ -60,12 +60,12 @@ Analysis submission, are we missing out on any types of analysis, What is needed
    * What is needed and what is "wishful thinking"
    * Next steps
 
-* Other discussion topics [1h]
+* Other discussion topics [0.5h]
    * User testing
    * Roll-out challenges
 
 
-**Way ahead**
+**Way ahead (1h)**
 
 * Priorities
 * Roadmap
