@@ -65,7 +65,7 @@ Analysis submission, are we missing out on any types of analysis, What is needed
    * Roll-out challenges
 
 
-**Way ahead (1h) **
+**Way ahead **
 
 * Priorities
 * Roadmap
