@@ -23,7 +23,7 @@ Analysis submission, are we missing out on any types of analysis, What is needed
 
 ## Proposed workshop agenda
 
-Start: 9AM, End: 5PM
+Start: 9AM, End: around 5PM
 
 **9AM to 9.30AM Introduction**
 
