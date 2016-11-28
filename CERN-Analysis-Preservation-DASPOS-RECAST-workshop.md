@@ -1,6 +1,4 @@
 
-### Draft Agenda
-
 **When:** January, see http://doodle.com/poll/7ek5xm5se3d2wk3s
 
 **Where:** CERN, physical presence preferred, virtual participation possible, if needed
