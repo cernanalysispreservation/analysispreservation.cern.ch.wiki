@@ -44,23 +44,23 @@ Analysis submission, are we missing out on any types of analysis, What is needed
 
 **Focused Discussions on "Describe, Capture, Reuse": current state, missing pieces and roadmap**
 
-* Describe  
+* Describe [1h]  
    * Functionality: quick intro and possible demo of analysis submission from session chair
    * Schemas, search
    * Connections to internal databases
    * Next steps
 
-* Capture
+* Capture [1h]
    * Functionality: quick intro from session chair and, if needed, demo
    * Tools, dependencies, scalability
    * Next steps
 
-* Reuse
+* Reuse [1h]
    * RECAST and DASPOS intros and (potentially) demonstrations in more detail. Quick intro from session chair 
    * What is needed and what is "wishful thinking"
    * Next steps
 
-* Other discussion topics
+* Other discussion topics [1h]
    * User testing
    * Roll-out challenges
 
