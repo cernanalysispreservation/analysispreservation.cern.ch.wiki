@@ -27,10 +27,10 @@ Analysis submission, are we missing out on any types of analysis, What is needed
 
 Start: 9AM, End: 5PM
 
-**Introduction**
+**9AM to 9.30AM Introduction**
 
-* 9AM: Welcome, What is today about [a few min] 
-* 9.10 to 9.30AM: Introduction [15min] 
+* Welcome, What is today about [a few min] 
+* Introduction [15min] 
    * What are we trying to do? Introduce topics of data/knowledge preservation, reproducibility [5 min]
    * What is our role? [15min]
       * CAP: describe, capture, reuse
@@ -38,8 +38,8 @@ Start: 9AM, End: 5PM
       * RECAST: reuse/re-interpretation, execution 
    * What is your role (community) 
 
-**Demonstration**
-* 9.30 to 10.30 AM: Demonstration immediate feedback on prototypes: from submission, preservation to re-execution of an analysis
+**9.30 to 10.30AM Demonstration**
+* Demonstration and immediate feedback on prototypes: from submission, preservation to re-execution of an analysis
 
 
 **Focused Discussions on "Describe, Capture, Reuse": current state, missing pieces and roadmap**
