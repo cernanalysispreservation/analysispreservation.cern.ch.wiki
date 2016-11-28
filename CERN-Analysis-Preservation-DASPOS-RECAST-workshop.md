@@ -40,7 +40,7 @@ Start: 9AM, End: 5PM
 
 **Demonstration and Discussion**
 
-*9.30 to 10.30 AM: Demonstrations and immediate feedback on prototypes: from submission, preservation to re-execution of an analysis*
+*9.30 to 10.30 AM: Demonstrations and immediate feedback on prototypes: from submission, preservation to re-execution of an analysis
 
 
 **Focused Discussions on "Describe, Capture, Reuse": current state, missing pieces and roadmap**
@@ -65,7 +65,7 @@ Start: 9AM, End: 5PM
 
 **Quick Coffee break**
 
-**2.30PM to 3.30PM: Other discussion topics [1h]**
+**2.30PM to 3.30PM: Other discussion topics**
    * User testing
    * Roll-out challenges
 
