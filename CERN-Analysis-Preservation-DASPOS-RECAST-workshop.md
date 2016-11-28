@@ -51,30 +51,30 @@ Start: 9AM, End: 5PM
    * Connections to internal databases
    * Next steps
 
-** Lunch break
+**Lunch break**
 
-* 12.30PM to 1PM: Capture [0.5 h]
+**12.30PM to 1PM: Capture [0.5 h] **
    * Functionality: quick intro from session chair and, if needed, demo
    * Tools, dependencies, scalability
    * Next steps
 
-* 1PM to 2PM: Reuse [1h]
+**1PM to 2PM: Reuse [1h]**
    * RECAST and DASPOS intros and (potentially) demonstrations in more detail. Quick intro from session chair 
    * What is needed and what is "wishful thinking"
    * Next steps
 
-* Quick Coffee break
+**Quick Coffee break**
 
-* 2.30PM to 3.30PM: Other discussion topics [1h]
+**2.30PM to 3.30PM: Other discussion topics [1h]**
    * User testing
    * Roll-out challenges
 
-** 3.30PM to 4.00PM: Way ahead**
+**3.30PM to 4.00PM: Way ahead**
 * Priorities
 * Roadmap
 * Wrapping up the discussion - what are the lessons learnt
 
-** 4PM with open end: Hands-on**
+**4PM with open end: Hands-on**
 * Learn how to prepare an analysis for reuse
 * Check how you can connect to CERN Analysis Preservation
 
