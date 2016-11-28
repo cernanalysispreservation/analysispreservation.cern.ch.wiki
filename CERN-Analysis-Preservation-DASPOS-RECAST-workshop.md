@@ -38,9 +38,7 @@ Start: 9AM, End: 5PM
       * RECAST: reuse/re-interpretation, execution 
    * What is your role (community) 
 
-**Demonstration and Discussion**
-
-*9.30 to 10.30 AM: Demonstrations and immediate feedback on prototypes: from submission, preservation to re-execution of an analysis
+**9.30 to 10.30 AM: Demonstration immediate feedback on prototypes: from submission, preservation to re-execution of an analysis**
 
 
 **Focused Discussions on "Describe, Capture, Reuse": current state, missing pieces and roadmap**
