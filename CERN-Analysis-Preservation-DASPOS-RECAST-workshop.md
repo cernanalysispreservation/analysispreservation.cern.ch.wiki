@@ -38,7 +38,7 @@ Start: 9AM, End: 5PM
       * RECAST: reuse/re-interpretation, execution 
    * What is your role (community) 
 
-** Demonstration
+**Demonstration**
 * 9.30 to 10.30 AM: Demonstration immediate feedback on prototypes: from submission, preservation to re-execution of an analysis
 
 
