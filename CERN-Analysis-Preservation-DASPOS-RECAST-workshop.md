@@ -25,11 +25,12 @@ Analysis submission, are we missing out on any types of analysis, What is needed
 
 **Proposed workshop agenda:**
 
+Start: 9AM, End: 5PM
 
 **Introduction**
 
-* Welcome, What is today about [a few min] 
-* Introduction [15min] 
+* 9AM: Welcome, What is today about [a few min] 
+* 9.10 to 9.30AM: Introduction [15min] 
    * What are we trying to do? Introduce topics of data/knowledge preservation, reproducibility [5 min]
    * What is our role? [15min]
       * CAP: describe, capture, reuse
@@ -39,36 +40,41 @@ Analysis submission, are we missing out on any types of analysis, What is needed
 
 **Demonstrations**
 
-* Demonstrations and immediate feedback on prototypes: from submission, preservation to re-execution of an analysis [1h] 
+* 9.30 to 10.30 AM: Demonstrations and immediate feedback on prototypes: from submission, preservation to re-execution of an analysis [1h] 
 
 
 **Focused Discussions on "Describe, Capture, Reuse": current state, missing pieces and roadmap**
 
-* Describe [1h]  
+* 10.30 to 11.30 AM Describe [1h]  
    * Functionality: quick intro and possible demo of analysis submission from session chair
    * Schemas, search
    * Connections to internal databases
    * Next steps
 
-* Capture [0.5 h]
+** Lunch break
+
+* 12.30PM to 1PM: Capture [0.5 h]
    * Functionality: quick intro from session chair and, if needed, demo
    * Tools, dependencies, scalability
    * Next steps
 
-* Reuse [1h]
+* 1PM to 2PM: Reuse [1h]
    * RECAST and DASPOS intros and (potentially) demonstrations in more detail. Quick intro from session chair 
    * What is needed and what is "wishful thinking"
    * Next steps
 
-* Other discussion topics [0.5h]
+* Quick Coffee break
+
+* 2.30PM to 3.30PM: Other discussion topics [1h]
    * User testing
    * Roll-out challenges
 
-
-**Way ahead (1h)**
-
+** 3.30PM to 4.00PM: Way ahead**
 * Priorities
 * Roadmap
 * Wrapping up the discussion - what are the lessons learnt
 
+** 4PM with open end: Hands-on**
+* Learn how to prepare an analysis for reuse
+* Check how you can connect to CERN Analysis Preservation
 
