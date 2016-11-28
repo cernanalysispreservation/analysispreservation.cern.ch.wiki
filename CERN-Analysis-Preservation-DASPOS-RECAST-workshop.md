@@ -23,7 +23,7 @@ Hence, in practice, after short demonstrations, most part of the day should be s
 Analysis submission, are we missing out on any types of analysis, What is needed (beyond RECAST) for reuse/reinterpretation, what is needed or interesting to do on top of CAP, how should tools be connected (for example connected to CAP), etc.
 
 
-**Proposed workshop agenda:**
+## Proposed workshop agenda
 
 Start: 9AM, End: 5PM
 
