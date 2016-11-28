@@ -40,7 +40,7 @@ Start: 9AM, End: around 5PM
 * Demonstration and immediate feedback on prototypes: from submission, preservation to re-execution of an analysis
 
 
-**Focused Discussions on "Describe, Capture, Reuse": current state, missing pieces and roadmap**
+**Focused Discussions on "Describe, Capture, Reuse": current state, missing pieces and roadmap: **
 
 **10.30 to 11.30 AM Describe** 
    * Functionality: quick intro and possible demo of analysis submission from session chair
