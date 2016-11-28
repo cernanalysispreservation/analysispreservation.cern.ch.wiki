@@ -50,7 +50,7 @@ Analysis submission, are we missing out on any types of analysis, What is needed
    * Connections to internal databases
    * Next steps
 
-* Capture [1h]
+* Capture [0.5 h]
    * Functionality: quick intro from session chair and, if needed, demo
    * Tools, dependencies, scalability
    * Next steps
@@ -65,7 +65,7 @@ Analysis submission, are we missing out on any types of analysis, What is needed
    * Roll-out challenges
 
 
-**Way ahead**
+**Way ahead (1h) **
 
 * Priorities
 * Roadmap
