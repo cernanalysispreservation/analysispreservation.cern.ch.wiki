@@ -28,13 +28,13 @@ Start: 9AM, End: around 5PM
 **9AM to 9.30AM Introduction**
 
 * Welcome, What is today about [a few min] 
-* Introduction [15min] 
+* Introduction [25min] 
    * What are we trying to do? Introduce topics of data/knowledge preservation, reproducibility [5 min]
    * What is our role? [15min]
       * CAP: describe, capture, reuse
       * DASPOS: Data and software preservation, reuse, execution
       * RECAST: reuse/re-interpretation, execution 
-   * What is your role (community) 
+   * What is the community's role? [5 min]
 
 **9.30 to 10.30AM Demonstration**
 * Demonstration and immediate feedback on prototypes: from submission, preservation to re-execution of an analysis
@@ -43,7 +43,7 @@ Start: 9AM, End: around 5PM
 **Focused Discussions on "Describe, Capture, Reuse": current state, missing pieces and roadmap:**
 
 **10.30 to 11.30 AM Describe** 
-   * Functionality: quick intro and possible demo of analysis submission from session chair
+   * Functionality: quick intro and demo of analysis description/submission from session chair
    * Schemas, search
    * Connections to internal databases
    * Next steps
@@ -51,13 +51,13 @@ Start: 9AM, End: around 5PM
 **Lunch break**
 
 **12.30PM to 1PM: Capture**
-   * Functionality: quick intro from session chair and, if needed, demo
+   * Functionality: quick intro and (possible) demo from session chair
    * Tools, dependencies, scalability
    * Next steps
 
 **1PM to 2PM: Reuse**
    * RECAST and DASPOS intros and (potentially) demonstrations in more detail. Quick intro from session chair 
-   * What is needed and what is "wishful thinking"
+   * What is needed and what is realizable
    * Next steps
 
 **Quick Coffee break**
@@ -69,9 +69,9 @@ Start: 9AM, End: around 5PM
 **3.30PM to 4.00PM: Way ahead**
 * Priorities
 * Roadmap
-* Wrapping up the discussion - what are the lessons learnt
+* Wrapping up the discussion - lessons learned
 
 **4PM with open end: Hands-on**
 * Learn how to prepare an analysis for reuse
-* Check how you can connect to CERN Analysis Preservation
+* Learn how you can connect to CERN Analysis Preservation
 
