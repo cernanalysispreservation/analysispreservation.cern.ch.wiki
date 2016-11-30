@@ -60,7 +60,7 @@ Start: 9AM, End: around 5PM
    * What is needed and what is realizable
    * Next steps
 
-**Quick Coffee break**
+**Coffee break**
 
 **2.30PM to 3.30PM: Other discussion topics**
    * User testing
