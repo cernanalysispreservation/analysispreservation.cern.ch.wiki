@@ -18,7 +18,7 @@ The aims of this mini workshop are:
 Dedicated sessions will allow a more detailed discussion of functionalities and expectations from the community to inform the roadmap of the services/tools/integrations.
 
 After short demonstrations, most of the day will be spent on a discussion of the next steps. Examples include, but are not limited to:  
-Analysis submission, are we missing out on any types of analysis, What is needed (beyond RECAST) for reuse/reinterpretation, what is needed or interesting to do on top of CAP, how can tools be connected (for example connected to CAP), etc.
+Analysis submission, are we missing out on any types of analysis, What is needed (beyond RECAST) for reuse/reinterpretation, what is needed or interesting to do on top of CAP, how can tools be connected (for example connected to CAP), search terms of interest, etc.
 
 
 ## Proposed workshop agenda
@@ -45,13 +45,13 @@ Start: 9AM, End: around 5PM
 **10.30 to 11.30 AM Describe** 
    * Functionality: quick intro and demo of analysis description/submission from session chair
    * Schemas, search
-   * Connections to internal databases
    * Next steps
 
 **Lunch break**
 
 **12.30PM to 1PM: Capture**
    * Functionality: quick intro and (possible) demo from session chair
+   * Connections to internal databases
    * Tools, dependencies, scalability
    * Next steps
 
