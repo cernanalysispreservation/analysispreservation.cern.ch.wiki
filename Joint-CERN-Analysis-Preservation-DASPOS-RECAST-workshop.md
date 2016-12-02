@@ -78,3 +78,4 @@ Start: 9.30AM, End: around 5PM
 * Learn how to prepare an analysis for reuse
 * Learn how you can connect to CERN Analysis Preservation
 
+Questions? Drop an email to analysis-preservation-support@cern.ch
