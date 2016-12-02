@@ -23,50 +23,55 @@ Analysis submission, are we missing out on any types of analysis, What is needed
 
 ## Proposed workshop agenda
 
-Start: 9AM, End: around 5PM
+Start: 9.30AM, End: around 5PM
 
-**9AM to 10AM Introduction**
+**9.30AM to 10.30AM Introduction**
 
-* Welcome, What is today about [a few min] 
-* Introduction [25min] 
-   * What are we trying to do? Introduce topics of data/knowledge preservation, reproducibility [5 min]
+* Welcome by organizers 
+* Introduction
+   * What are we trying to do? Introduce topics of data/knowledge preservation, reproducibility [10 min]
    * What is our role? [15min]
       * CAP: describe, capture, reuse
       * DASPOS: Data and software preservation, reuse, execution
       * RECAST: reuse/re-interpretation, execution 
-   * What is the community's role? [5 min]
+   * What is the community's role? [10 min]
+   * What are we trying to achieve today? [5 min]
 * Quick demonstration on prototypes: from submission, preservation to re-execution of an analysis
 
 
 **Focused Discussions on "Describe, Capture, Reuse": current state, missing pieces and roadmap:**
 
-**10.30 to 11.30 AM Describe** 
+**10.30 to 11.45 AM Describe** 
    * Functionality: quick intro and demo of analysis description/submission from session chair
    * Schemas, search
    * Next steps
+   * Discussion
 
 **Lunch break**
 
-**12.30PM to 1PM: Capture**
+**12.30PM to 1.30PM: Capture**
    * Functionality: quick intro and (possible) demo from session chair
    * Connections to internal databases
    * Tools, dependencies, scalability
    * Next steps
+   * Discussion
 
-**1PM to 2PM: Reuse**
+**1.30PM to 2.30PM: Reuse**
    * RECAST and DASPOS intros and (potentially) demonstrations in more detail. Quick intro from session chair 
    * What is needed and what is realizable
    * Next steps
+   * Discussion
 
 **Coffee break**
 
-**2.30PM to 3.30PM: Other discussion topics**
+**3PM to 3.30PM: Other discussion topics**
    * User testing
-   * Roll-out challenges
+   * Discussion
 
 **3.30PM to 4.00PM: Way ahead**
 * Priorities
 * Roadmap
+* Raising awarenes and roll-out challenges
 * Wrapping up the discussion - lessons learned
 
 **4PM with open end: Hands-on**
