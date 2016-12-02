@@ -1,0 +1,1 @@
+[Workshop agenda](https://github.com/cernanalysispreservation/analysis preservation.cern.ch/wiki/Joint CERN Analysis Preservation DASPOS RECAST workshop)
