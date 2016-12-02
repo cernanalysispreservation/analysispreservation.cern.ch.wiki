@@ -25,7 +25,7 @@ Analysis submission, are we missing out on any types of analysis, What is needed
 
 Start: 9AM, End: around 5PM
 
-**9AM to 9.30AM Introduction**
+**9AM to 10AM Introduction**
 
 * Welcome, What is today about [a few min] 
 * Introduction [25min] 
@@ -35,9 +35,7 @@ Start: 9AM, End: around 5PM
       * DASPOS: Data and software preservation, reuse, execution
       * RECAST: reuse/re-interpretation, execution 
    * What is the community's role? [5 min]
-
-**9.30 to 10.30AM Demonstration**
-* Demonstration and immediate feedback on prototypes: from submission, preservation to re-execution of an analysis
+* Quick demonstration on prototypes: from submission, preservation to re-execution of an analysis
 
 
 **Focused Discussions on "Describe, Capture, Reuse": current state, missing pieces and roadmap:**
