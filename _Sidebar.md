@@ -14,7 +14,3 @@
 ## [User stories] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/User-Stories)
 ## [Roadmap] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Roadmap)
 
-## [LHCb] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/LHCb-data-production-database)
-* [Data preservation project at LHCb] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Data-preservation-project-at-LHCb)
-* [LHCb data production database] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/LHCb-data-production-database)
-* [Web portal for LHCb data production] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Web-portal-for-LHCb-data-production)
