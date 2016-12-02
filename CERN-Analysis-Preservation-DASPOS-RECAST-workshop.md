@@ -3,7 +3,7 @@
 
 **Where:** CERN, physical presence preferred, virtual participation possible, if needed
 
-**How long:** 1 day
+**How long:** 1 day, 9.30AM to ca. 5PM
 
 **Who should come:** delegates from the LHC collaborations, core CAP/RECAST/DASPOS team, everyone who is interested in reproducible research
 
