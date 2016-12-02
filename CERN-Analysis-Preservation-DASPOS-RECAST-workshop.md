@@ -5,7 +5,7 @@
 
 **How long:** 1 day
 
-**Who should come:** delegates from the LHC collaborations, core CAP/RECAST/DASPOS team
+**Who should come:** delegates from the LHC collaborations, core CAP/RECAST/DASPOS team, everyone who is interested in reproducible research
 
 
 **Abstract**
