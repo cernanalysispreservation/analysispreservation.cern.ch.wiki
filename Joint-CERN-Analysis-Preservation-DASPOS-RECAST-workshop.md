@@ -25,7 +25,7 @@ Analysis submission, are we missing out on any types of analysis, What is needed
 
 Start: 9.30AM, End: around 5PM
 
-**9.30AM to 10.30AM Introduction**
+**9.30AM to 10.30AM: Introduction**
 
 * Welcome by organizers 
 * Introduction
