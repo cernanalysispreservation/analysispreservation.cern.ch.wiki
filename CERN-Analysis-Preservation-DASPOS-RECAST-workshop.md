@@ -41,7 +41,7 @@ Start: 9.30AM, End: around 5PM
 
 **Focused Discussions on "Describe, Capture, Reuse": current state, missing pieces and roadmap:**
 
-**10.30 to 11.45 AM Describe** 
+**10.30 to 11.45 AM: Describe** 
    * Functionality: quick intro and demo of analysis description/submission from session chair
    * Schemas, search
    * Next steps
