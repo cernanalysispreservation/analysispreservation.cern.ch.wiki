@@ -56,7 +56,7 @@ Start: 9.30AM, End: around 5PM
    * Next steps
    * Discussion
 
-**1.30PM to 2.30PM: Reuse (Chaired by Lukas Heinrich and Diego Delemos)**
+**1.30PM to 2.30PM: Reuse (Chaired by Lukas Heinrich and Diego Rodríguez)**
    * RECAST and DASPOS intros and (potentially) demonstrations in more detail. Quick intro from session chairs 
    * What is needed and what is realizable
    * Next steps
