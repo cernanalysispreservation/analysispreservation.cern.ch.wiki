@@ -64,7 +64,7 @@ Start: 9.30AM, End: around 5PM
 
 **Coffee break**
 
-**3PM to 3.30PM: Other discussion topics**
+**3PM to 3.30PM: Additional discussion topics**
    * User testing
    * Discussion
 
