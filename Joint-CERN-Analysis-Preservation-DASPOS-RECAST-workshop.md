@@ -41,7 +41,7 @@ Start: 9.30AM, End: around 5PM
 
 **Focused Discussions on "Describe, Capture, Reuse": current state, missing pieces and roadmap:**
 
-**10.30 to 11.45 AM: Describe (Chaired by Artemis Lavasa and Sünje Dallmeier-Tiessen)** 
+**10.30 to 11.45 AM: Describe (Chaired by Sünje Dallmeier-Tiessen and Artemis Lavasa)** 
    * Functionality: quick intro and demo of analysis description/submission from session chair
    * Schemas, search
    * Next steps
@@ -49,7 +49,7 @@ Start: 9.30AM, End: around 5PM
 
 **Lunch break**
 
-**12.30PM to 1.30PM: Capture (Chaired by Tibor Simko and Jiri Kuncar)**
+**12.30PM to 1.30PM: Capture (Chaired by Jiri Kuncar and Tibor Simko)**
    * Functionality: quick intro and (possible) demo from session chairs
    * Connections to internal databases
    * Tools, dependencies, scalability
