@@ -1,7 +1,7 @@
 
 **When:** January/February 2017, see http://doodle.com/poll/7ek5xm5se3d2wk3s
 
-**Where:** CERN, physical presence preferred, virtual participation possible, if needed
+**Where:** CERN, physical presence preferred; virtual participation possible, if needed
 
 **How long:** 1 day; 9.30AM to ca. 5PM
 
@@ -42,7 +42,7 @@ Start: 9.30AM, End: around 5PM
 **Focused Discussions on "Describe, Capture, Reuse": current state, missing pieces and roadmap:**
 
 **10.30 to 11.45 AM: Describe (Chaired by Sünje Dallmeier-Tiessen and Artemis Lavasa)** 
-   * Functionality: quick intro and demo of analysis description/submission from session chair
+   * Functionality: quick intro and demo of analysis description/submission from session chairs
    * Schemas, search
    * Next steps
    * Discussion
