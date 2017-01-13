@@ -1,5 +1,5 @@
 
-**When:** January/February 2017, see http://doodle.com/poll/7ek5xm5se3d2wk3s
+**When:** February 2nd, see http://doodle.com/poll/7ek5xm5se3d2wk3s
 
 **Where:** CERN, physical presence preferred; virtual participation possible, if needed
 
