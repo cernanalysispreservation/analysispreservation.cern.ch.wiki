@@ -17,7 +17,7 @@ The aims of this mini workshop are:
 
 Dedicated sessions will allow a more detailed discussion of functionalities and expectations from the community to inform the roadmap of the services/tools/integrations.
 
-After short demonstrations, most of the day will be spent on a discussion of the next steps. Examples include, but are not limited to:  
+Based on the demonstration of the recent prototype most of the day will be spent on a discussion of the next steps. Examples include, but are not limited to:  
 Analysis submission, are we missing out on any types of analysis, What is needed (beyond RECAST) for reuse/reinterpretation, what is needed or interesting to do on top of CAP, how can tools be connected (for example connected to CAP), search terms of interest, etc.
 
 
@@ -28,15 +28,14 @@ Start: 9.30AM, End: around 5PM
 **9.30AM to 10.30AM: Introduction**
 
 * Welcome by organizers 
-* Introduction
-   * What are we trying to do? Introduce topics of data/knowledge preservation, reproducibility [10 min]
-   * What is our role? [15min]
+* Introduction (@suenjedt)
+   * What are we trying to do? Introduce topics of data/knowledge preservation, reproducibility 
+   * What is our role? 
       * CAP: describe, capture, reuse
       * DASPOS: Data and software preservation, reuse, execution
       * RECAST: reuse/re-interpretation, execution 
-   * What is the community's role? [10 min]
-   * What are we trying to achieve today? [5 min]
-* Quick demonstration on prototypes: from submission, preservation to re-execution of an analysis
+   * What is the community's role? 
+   * What are we trying to achieve today? 
 
 
 **Focused Discussions on "Describe, Capture, Reuse": current state, missing pieces and roadmap:**
