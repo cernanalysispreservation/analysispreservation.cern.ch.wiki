@@ -40,26 +40,35 @@ Start: 9.30AM, End: around 5PM
 
 **Focused Discussions on "Describe, Capture, Reuse": current state, missing pieces and roadmap:**
 
-**10.30 to 11.45 AM: Describe (Chaired by Sünje Dallmeier-Tiessen and Artemis Lavasa)** 
-   * Functionality: quick intro and demo of analysis description/submission from session chairs
-   * Schemas, search
-   * Next steps
-   * Discussion
+**10.30 to 11.45 AM: Describe** 
+- Overview of "Describe" pillar activities. (@suenjedt)
+- JSON Schemas as an analysis knowledge description technique. Common and
+  experiment-specific parts. (@ArtemisLav)
+- Completeness of knowledge. Low-level technical information and high-level
+  physics information. CMS use case and demo. (@Kjili)
+- Searching inside knowledge. Simple and advanced query possibilities. Live
+  demo.
+- Discussion and next steps.
 
 **Lunch break**
 
-**12.30PM to 1.30PM: Capture (Chaired by Jiri Kuncar and Tibor Simko)**
-   * Functionality: quick intro and (possible) demo from session chairs
-   * Connections to internal databases
-   * Tools, dependencies, scalability
-   * Next steps
-   * Discussion
+**12.30PM to 1.30PM: Capture**
+- Overview of "Capture" pillar activities. (@tiborsimko)
+- CAP system architecture. (@pamfilos)
+- Pulling information from internal collaboration databases. LHCb use case and
+  demo. (@ioannistsanaktsidis)
+- Submitting analyses by users. CMS use case and demo. (@ioannistsanaktsidis)
+- Capturing local and external files by background ingestion. Live demo.
+  (@jirikuncar)
+- Discussion and next steps.
 
-**1.30PM to 2.30PM: Reuse (Chaired by Lukas Heinrich and Diego Rodríguez)**
-   * RECAST and DASPOS intros and (potentially) demonstrations in more detail. Quick intro from session chairs 
-   * What is needed and what is realizable
-   * Next steps
-   * Discussion
+
+**1.30PM to 2.30PM: Reuse**
+- Overview of "Reuse" pillar activities. (@tiborsimko)
+- REANA system architecture. (@diegodelemos)
+- ATLAS RECAST use case and demo. (@lukasheinrich)
+- LHCb use case and demo. (@atrisovic)
+- Discussion and next steps.
 
 **Coffee break**
 
