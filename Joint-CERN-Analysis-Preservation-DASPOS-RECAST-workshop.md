@@ -1,7 +1,7 @@
 
 **When:** February 2nd, see http://doodle.com/poll/7ek5xm5se3d2wk3s
 
-**Where:** CERN, Room 3-R-002 (close to R1); physical presence preferred; vidyo possible, if needed
+**Where:** CERN, Room 3-R-002 (close to R1); physical presence preferred; virtual participation possible if needed
 
 **How long:** 1 day; 9.30AM to ca. 5PM
 
