@@ -27,7 +27,7 @@ Start: 9.30AM, End: around 5PM
 
 **9.30AM to 10.30AM: Introduction**
 
-* Welcome by organizers, Round of introduction 
+* Welcome and round of introduction 
 * Introduction (@suenjedt)
    * What are we trying to do? Introduce topics of data/knowledge preservation, reproducibility 
    * What is our role? 
