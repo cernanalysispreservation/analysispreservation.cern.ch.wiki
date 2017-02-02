@@ -1,0 +1,30 @@
+Overview
+========
+
+About
+-----
+
+The CERN Analysis Preservation pilot project is developing a set of tools that
+support particle physics researchers in preserving the knowledge around analyses
+so that capturing, sharing, reusing and reinterpreting data becomes easier.
+
+The CERN Analysis Preservation efforts focus on three pillars: 
+
+1. **describe** aims at capturing the structured knowledge information about data analysis processes;
+2. **capture** aims at capturing the computing environment, the software code, the datasets, the configuration and other information assets used in data analyses;
+3. **reuse** aims at re-instantiating preserved analyses on a containerised computing cloud for the purposes of re-validation and re-interpretation.
+
+Pillar 1: Describe
+------------------
+
+.. image:: http://simko.home.cern.ch/simko/tmp/cap-workshop-2017-02-02/pillar-describe.png
+
+Pillar 2: Capture
+-----------------
+
+.. image:: http://simko.home.cern.ch/simko/tmp/cap-workshop-2017-02-02/pillar-capture.png
+
+Pillar 3: Reuse
+---------------
+
+.. image:: http://simko.home.cern.ch/simko/tmp/cap-workshop-2017-02-02/pillar-reuse.png
