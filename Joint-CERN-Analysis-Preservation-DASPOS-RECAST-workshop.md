@@ -20,7 +20,7 @@ Dedicated sessions will allow a more detailed discussion of functionalities and 
 Based on the demonstration of the recent prototype most of the day will be spent on a discussion of the next steps. Examples include, but are not limited to:  
 Analysis submission, are we missing out on any types of analysis, What is needed (beyond RECAST) for reuse/reinterpretation, what is needed or interesting to do on top of CAP, how can tools be connected (for example connected to CAP), search terms of interest, etc.
 
-Materials from this workshop are available here: https://indico.cern.ch/event/611389/
+Additional materials from this workshop are available here: https://indico.cern.ch/event/611389/
 
 
 ## Proposed workshop agenda
