@@ -38,7 +38,7 @@ Start: 9.30AM, End: around 5PM
    * What are we trying to achieve today? 
 
 
-**Focused Discussions on "Describe, Capture, Reuse": current state, missing pieces and roadmap:**
+**Focused Discussions on "[Describe, Capture, Reuse](https://github.com/cernanalysispreservation/analysispreservation.cern.ch/wiki/Overview)": current state, missing pieces and roadmap:**
 
 **10.30 to 11.30 AM: Describe** 
 - Overview of "Describe" pillar activities. (@suenjedt)
