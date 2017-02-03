@@ -41,7 +41,7 @@ Start: 9.30AM, End: around 5PM
 **Focused Discussions on "[Describe, Capture, Reuse](https://github.com/cernanalysispreservation/analysispreservation.cern.ch/wiki/Overview)": current state, missing pieces and roadmap:**
 
 **10.30 to 11.30 AM: Describe** 
-- Overview of "Describe" pillar activities. (@suenjedt)
+- Overview of "[Describe](https://github.com/cernanalysispreservation/analysispreservation.cern.ch/wiki/Overview)" pillar activities. (@suenjedt)
 - JSON Schemas as an analysis knowledge description technique. Common and
   experiment-specific parts. (@ArtemisLav)
 - Completeness of knowledge. Low-level technical information and high-level
@@ -53,7 +53,7 @@ Start: 9.30AM, End: around 5PM
 **Lunch break**
 
 **12.30PM to 1.30PM: Capture**
-- Overview of "Capture" pillar activities. (@tiborsimko)
+- Overview of "[Capture](https://github.com/cernanalysispreservation/analysispreservation.cern.ch/wiki/Overview)" pillar activities. (@tiborsimko)
 - CAP system architecture. (@pamfilos)
 - Pulling information from internal collaboration databases. LHCb use case and
   demo. (@ioannistsanaktsidis)
@@ -64,7 +64,7 @@ Start: 9.30AM, End: around 5PM
 
 
 **1.30PM to 2.30PM: Reuse**
-- Overview of "Reuse" pillar activities. (@tiborsimko)
+- Overview of "[Reuse](https://github.com/cernanalysispreservation/analysispreservation.cern.ch/wiki/Overview)" pillar activities. (@tiborsimko)
 - REANA system architecture. (@diegodelemos)
 - ATLAS RECAST use case and demo. (@lukasheinrich)
 - LHCb use case and demo. (@atrisovic)
