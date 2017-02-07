@@ -26,5 +26,10 @@ Attendees: Representatives from LHC experiments, CAP team, members from DASPOS a
 https://github.com/cernanalysispreservation/analysispreservation.cern.ch/tree/master/cap/jsonschemas
 * The forms for each collaboration (accessible through CAP) are a representation of these JSON schemas. Depending on the preference and work environment of the collaboration, the functionalities of the form can be adjusted, i.e. to provide sufficient detail on the physics details and dependencies. 
 
+### Capture Pillar
+* Overview chart of the capture pillar:https://github.com/cernanalysispreservation/analysispreservation.cern.ch/wiki/Overview#pillar-2-capture
+* The fundamental architecture to preserve files has been set up using CERN EOS, the Invenio Digital Library Software with e.g. JSON schema management and Elasticsearch and AngularJS for frontend
+See slides: https://indico.cern.ch/event/611389/attachments/1406852/2150011/project_architecture.pdf
+* The new web page has been set up and is now in a prototype state. Naturally, the prototype will evolve further during the next weeks and months so that it can be tested further and files are stored. Access restrictions are following those established through CERN SSO/Egroups.  
 
 
