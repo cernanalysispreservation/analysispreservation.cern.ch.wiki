@@ -29,11 +29,11 @@ https://github.com/cernanalysispreservation/analysispreservation.cern.ch/tree/ma
 ### Capture Pillar
 * Overview chart of the [capture pillar](https://github.com/cernanalysispreservation/analysispreservation.cern.ch/wiki/Overview#pillar-2-capture)
 * The fundamental architecture to preserve files has been set up using CERN EOS, the Invenio Digital Library Software with e.g. JSON schema management and Elasticsearch and AngularJS for frontend
-See slides: https://indico.cern.ch/event/611389/attachments/1406852/2150011/project_architecture.pdf
-* The new web page has been set up and is now in a prototype state. Naturally, the prototype will evolve further during the next weeks and months so that it can be tested further and files are stored. Access restrictions are following those established through CERN SSO/Egroups.  
+    * See slides: https://indico.cern.ch/event/611389/attachments/1406852/2150011/project_architecture.pdf
+* An updated CAP platform has been set up and is now in a prototype state. Naturally, the prototype will evolve further during the next weeks and months so that it can be tested further and files are stored. Access restrictions are following those established through CERN SSO/Egroups.  
 
 ### Reuse Pillar
-* [Reuse pillar overview chart](https://github.com/cernanalysispreservation/analysispreservation.cern.ch/wiki/Overview#pillar-3-reuse)
+* Overview chart of [reuse pillar](https://github.com/cernanalysispreservation/analysispreservation.cern.ch/wiki/Overview#pillar-3-reuse)
 * REANA is the platform that enables users to rerun the analysis stored on CAP. It has been set up using Kubernetes as a computing backend on CERN Open Stack... Tools like RECAST with the Yadage workflows can plug in and use the setup to allow users to rerun analysis. CAP is currently the major client, but it can be used by any other such as Zenodo, CERN Open Data and RECAST. See slides: https://indico.cern.ch/event/611389/attachments/1406852/2151045/REANA-architecture-technologies-dev-process.pdf
 * RECAST/REANA slides: https://indico.cern.ch/event/611389/attachments/1406852/2150142/CAPRECASTWorkshop.pdf
 
