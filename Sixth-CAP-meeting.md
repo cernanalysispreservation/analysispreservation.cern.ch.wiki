@@ -18,7 +18,7 @@ Attendees: Representatives from LHC experiments, CAP team, members from DASPOS a
 * Work on CERN Analysis Preservation is organized in three pillars:
     * Describe: In order to understand the steps and results of analysis it is crucial to identify the main elements of the analysis. This varies by collaboration/working group so there is a challenge to handle standardisation vs. completeness
     * Capture: To later access and use the content it is needed to capture the content. Additional challenge arise due to large files, reused information, versioning. 
-    *Reuse: users accessing content on CAP should be able to instantiate it. 
+    * Reuse: users accessing content on CAP should be able to instantiate it. 
 
 ### Describe Pillar
 * Overview chart of the [describe pillar](https://github.com/cernanalysispreservation/analysispreservation.cern.ch/wiki/Overview#pillar-1-describe) 
@@ -42,9 +42,10 @@ See slides: https://indico.cern.ch/event/611389/attachments/1406852/2150011/proj
     * Clear responsible person on either side (collaboration and CAP Team)
     * CAP team can support building the connector, but we need help to know which information goes where, which fields are relevant/change/update regularly
     * If possible, an API would be great to interface with internal tools
-* A draft version of a CAP “record”/”entry” should also be versioned and should be shareable within small group. Request: Enhance the draft mode so one can share it with certain people or the working group. Current draft record default foresees that only creator can view and edit. 
+* A draft version of a CAP “record”/”entry” should also be versioned and should be shareable within small group. Request: Enhance the draft mode so one can share it with selected people or the working group. Current draft record default foresees that only creator can view and edit. 
 * Investigate different types of records, ordinary analysis records and “reference records” (e.g. for Rivet) that can be referenced/used by other records 
-* Need for many to many relationships. Towards an analysis registry (suggestion by Kyle)
+    * Need for many to many relationships. 
+    * Towards an analysis registry (suggestion by Kyle)
 * Need to underline that the definition of the analysis within CAP can vary slightly from collaboration to collaboration, e.g. when it should be put into CAP - from the start of analysis of towards the end. This influences cross-linking functionalities for example. If researchers submit early it might happen that the analysis is not finally published as a publication. If the content is submitted for publication approval only, there are fewer versions and always a publication associated to it. CAP can support both as it features versioning. 
 * Need for export to HEPData or others (where to?). Lukas Heinrich will start building a trial connector to HEPData.
 one use case of CAP for REANA/RECAST: run analyses from CAP every month or so to see if any breaks due to external dependencies
@@ -60,4 +61,4 @@ one use case of CAP for REANA/RECAST: run analyses from CAP every month or so to
 8. Beta-release 
 9. Political approval (internal in the collaborations and CERN)
 
-Next meeting at DPHEP workshop March 13th to 15th. Time depending on final DPHEP agenda. 
+Next meeting at DPHEP workshop March 13th to 15th. Time depending on the final [workshop agenda](https://indico.cern.ch/event/588219/). 
