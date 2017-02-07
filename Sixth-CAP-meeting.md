@@ -21,7 +21,7 @@ Attendees: Representatives from LHC experiments, CAP team, members from DASPOS a
     *Reuse: users accessing content on CAP should be able to instantiate it. 
 
 ### Describe Pillar
-* Overview chart of the describe pillar: https://github.com/cernanalysispreservation/analysispreservation.cern.ch/wiki/Overview#pillar-1-describe 
+* Overview chart of the [describe pillar](https://github.com/cernanalysispreservation/analysispreservation.cern.ch/wiki/Overview#pillar-1-describe) 
 * The description of the analysis is done in JSON format. A range of schemas exist for CAP now. The CAP team aims to standardize these as much as possible (with the limitation that only very few preservation standards exist) while allowing flexibility to adjust to community practices. Schemas are versioned. 
 https://github.com/cernanalysispreservation/analysispreservation.cern.ch/tree/master/cap/jsonschemas
 * The forms for each collaboration (accessible through CAP) are a representation of these JSON schemas. Depending on the preference and work environment of the collaboration, the functionalities of the form can be adjusted, i.e. to provide sufficient detail on the physics details and dependencies. 
