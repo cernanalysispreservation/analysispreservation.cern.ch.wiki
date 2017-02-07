@@ -8,6 +8,7 @@
 * [Third CAP meeting] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Third-CAP-meeting)
 * [Fourth CAP meeting] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Fourth-CAP-meeting)
 * [Fifth CAP meeting] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Fifth-CAP-meeting)
+* [Sixth CAP meeting - CAP/DASPOS/RECAST workshop] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Sixth-CAP-meeting)
 
 ## [Workshops] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Workshops)
 * [Joint CAP - DASPOS - RECAST workshop] (https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Joint-CERN-Analysis-Preservation-DASPOS-RECAST-workshop)
