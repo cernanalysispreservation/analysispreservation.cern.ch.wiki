@@ -1,4 +1,6 @@
 
+**Notes from the workshop [are available](https://github.com/cernanalysispreservation/analysispreservation.cern.ch/wiki/Sixth-CAP-meeting)
+
 **When:** February 2nd
 
 **Where:** CERN, Room 3-R-002 (close to R1); physical presence preferred; virtual participation possible if needed
