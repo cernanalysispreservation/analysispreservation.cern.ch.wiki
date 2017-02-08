@@ -1,6 +1,4 @@
 
-**Notes** from the workshop [are available](https://github.com/cernanalysispreservation/analysispreservation.cern.ch/wiki/Sixth-CAP-meeting)
-
 **When:** February 2nd
 
 **Where:** CERN, Room 3-R-002 (close to R1); physical presence preferred; virtual participation possible if needed
@@ -23,6 +21,7 @@ Based on the demonstration of the recent prototype most of the day will be spent
 Analysis submission, are we missing out on any types of analysis, What is needed (beyond RECAST) for reuse/reinterpretation, what is needed or interesting to do on top of CAP, how can tools be connected (for example connected to CAP), search terms of interest, etc.
 
 Additional materials from this workshop are available here: https://indico.cern.ch/event/611389/
+**Notes** from the workshop [are available](https://github.com/cernanalysispreservation/analysispreservation.cern.ch/wiki/Sixth-CAP-meeting)
 
 
 ## Proposed workshop agenda
