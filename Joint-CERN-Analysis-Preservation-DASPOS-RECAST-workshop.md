@@ -1,5 +1,5 @@
 
-**Notes from the workshop [are available](https://github.com/cernanalysispreservation/analysispreservation.cern.ch/wiki/Sixth-CAP-meeting)
+**Notes** from the workshop [are available](https://github.com/cernanalysispreservation/analysispreservation.cern.ch/wiki/Sixth-CAP-meeting)
 
 **When:** February 2nd
 
