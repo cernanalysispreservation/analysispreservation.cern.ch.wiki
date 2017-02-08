@@ -1,5 +1,5 @@
 ## Notes from the CERN Analysis Preservation/DASPOS/RECAST workshop  
-February 2nd, 2016 at CERN
+February 2nd, 2017 at CERN
 
 Agenda: 
 https://github.com/cernanalysispreservation/analysispreservation.cern.ch/wiki/Joint-CERN-Analysis-Preservation-DASPOS-RECAST-workshop
