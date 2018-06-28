@@ -34,7 +34,7 @@ Focusing on the demos, the following progress or feedback should be noted.
 * Connection to several collaborations' databases was implemented to support the submission process by autocompleting of fields
 * Analysis sharing is enabled with flexible permissions to enable collaborative editing/reading of an analysis
 * File and repository upload is implemented
-* The analysis schemas (JSON) are flexible to handle a wide range of different analyses (versioned schema)
+* The analysis schemas (JSON) are flexible to handle a wide range of different analyses
 
 ## CAP search
 
@@ -42,16 +42,16 @@ Focusing on the demos, the following progress or feedback should be noted.
 
 ## [CAP-client](https://cap-client.readthedocs.io)
 
-* CAP-client is created to make submission as easy as possible (CLI)
+* CAP-client is created to make analysis submission as easy as possible
 * Suggestion to extend functionality
 
 ## [REANA](http://www.reanahub.io)
 
 * A reana-client is implemented to support the communication with the service
-* Support for multiple computational workflow needs 
+* Support for multiple computational workflow needed 
 
 ## CAP-REANA bridge:
 
-* Prototype of the link has been demonstrated
+* Prototype of the link between the services has been demonstrated
 * A selection of preserved analysis can now be instantiated through “Rerun on REANA” button on CAP
 * Parameters can be selected when starting the analysis
