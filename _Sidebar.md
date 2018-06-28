@@ -12,9 +12,9 @@
 
 ## [Workshops](https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Workshops)
 * [Joint CAP - DASPOS - RECAST workshop](https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Joint-CERN-Analysis-Preservation-DASPOS-RECAST-workshop)
+* [CERN Analysis Preservation & REANA Workshop](https://github.com/cernanalysispreservation/analysispreservation.cern.ch/wiki/CERN-Analysis-Preservation-&-REANA-Workshop)
 
 ## [Requirements](https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Requirements-Engineering-for-CAP)
 ## [Use cases](https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Use-cases)
 ## [User stories](https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/User-Stories)
 ## [Roadmap](https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Roadmap)
-
