@@ -25,5 +25,32 @@ The presentations, demos and discussions showcased the strategies and developmen
 * agree on adoption scheme and next steps
 
 The presentations by the representatives of the LHC collaborations are available on Indico. 
-Focusing on the demos, the following details or feedback should be noted. 
+Focusing on the demos, the following progress or feedback should be noted. 
 
+## [The CAP form](https://analysispreservation.cern.ch)
+
+* CAP uses CERN OAuth and standard e-group setup 
+* Connection to several collaborations' databases was implemented to support the submission process by autocompleting of fields
+* Analysis sharing is enabled with flexible permissions to enable collaborative editing/reading of an analysis
+* File and repository upload is implemented
+* The analysis schemas (JSON) are flexible to handle a wide range of different analyses (versioned schema)
+
+## CAP search
+
+* Intelligent search is implemented to look for any kind of metadata or files that have been submitted to CAP (examples vary from specific datasets to data P_T cuts etc.)
+
+## [CAP-client](https://cap-client.readthedocs.io)
+
+* CAP-client is created to make submission as easy as possible (CLI)
+* Suggestion to extend functionality
+
+## [REANA](http://www.reanahub.io)
+
+* A reana-client is implemented to support the communication with the service
+* Support for multiple computational workflow needs 
+
+## CAP-REANA bridge:
+
+* Prototype of the link has been demonstrated
+* A selection of preserved analysis can now be instantiated through “Rerun on REANA” button on CAP
+* Parameters can be selected when starting the analysis
