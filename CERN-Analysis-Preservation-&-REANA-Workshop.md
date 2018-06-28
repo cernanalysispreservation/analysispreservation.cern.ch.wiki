@@ -1,6 +1,7 @@
 ## Agenda
 
-See official [indico page here](https://indico.cern.ch/event/720455/). 
+See official [indico page here](https://indico.cern.ch/event/720455/).   
+Date of the workshop: 20 Jun 2018
 
 ## Summary
 
