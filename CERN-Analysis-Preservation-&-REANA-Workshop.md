@@ -12,9 +12,10 @@ The presentations, demos and discussions showcased strategies and developments r
 **ALICE:** 
 * capture and preservation of Lego trains
 * enable preservation of analysis macros (typically fitting and plotting) 
+* take next steps reg. internal discussions
 
 **ATLAS:** 
-* enable automated links with GLANCE and Gitlab
+* enable automated links with GLANCE and respective Gitlab repositories
 * collect more analysis examples
 
 **CMS:** 
