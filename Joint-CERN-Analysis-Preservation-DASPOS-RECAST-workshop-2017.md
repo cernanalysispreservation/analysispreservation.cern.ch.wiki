@@ -1,5 +1,5 @@
 
-**When:** February 2nd
+**When:** February 2nd 2017
 
 **Where:** CERN, Room 3-R-002 (close to R1); physical presence preferred; virtual participation possible if needed
 
