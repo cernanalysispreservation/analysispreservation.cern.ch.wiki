@@ -11,8 +11,8 @@
 * [Sixth CAP meeting - CAP/DASPOS/RECAST workshop](https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Sixth-CAP-meeting)
 
 ## [Workshops](https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Workshops)
-* [Joint CAP - DASPOS - RECAST workshop](https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Joint-CERN-Analysis-Preservation-DASPOS-RECAST-workshop)
-* [CERN Analysis Preservation & REANA Workshop](https://github.com/cernanalysispreservation/analysispreservation.cern.ch/wiki/CERN-Analysis-Preservation-&-REANA-Workshop)
+* [Joint CAP - DASPOS - RECAST workshop 2017](https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Joint-CERN-Analysis-Preservation-DASPOS-RECAST-workshop)
+* [CERN Analysis Preservation & REANA Workshop 2018](https://github.com/cernanalysispreservation/analysispreservation.cern.ch/wiki/CERN-Analysis-Preservation-&-REANA-Workshop)
 * [CERN Analysis Preservation Bootcamp 2020](https://indico.cern.ch/event/854880/)
 
 ## [Requirements](https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Requirements-Engineering-for-CAP)
