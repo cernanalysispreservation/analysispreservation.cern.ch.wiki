@@ -1,4 +1,4 @@
-Welcome to the wiki accompanying the development of the CERN Analysis Preservation (CAP).
+Welcome to the wiki accompanying the development of the CERN Analysis Preservation (CAP). The actual service is available at https://analysispreservation.cern.ch/. 
 
 Here you find an [overview of the service](https://github.com/cernanalysispreservation/analysis-preservation.cern.ch/wiki/Overview) and additional information about the use cases, meeting notes, and more.
 
